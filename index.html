@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新しい趣味はじめてみる？</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>新しい趣味はじめてみる？</h1>
+            <p class="subtitle">40代からの新しい挑戦を応援します</p>
+        </header>
+
+        <div class="filter-section">
+            <h2>カテゴリーから探す</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">すべて</button>
+                <button class="filter-btn" data-category="creative">クリエイティブ</button>
+                <button class="filter-btn" data-category="sports">スポーツ・運動</button>
+                <button class="filter-btn" data-category="culture">文化・教養</button>
+                <button class="filter-btn" data-category="outdoor">アウトドア</button>
+                <button class="filter-btn" data-category="relax">リラックス</button>
+            </div>
+        </div>
+
+        <main class="hobbies-grid" id="hobbiesGrid">
+        </main>
+
+        <div class="modal" id="hobbyModal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+                <div class="modal-details">
+                    <div class="detail-item">
+                        <span class="detail-label">難易度：</span>
+                        <span id="modalDifficulty"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">初期費用：</span>
+                        <span id="modalCost"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">必要な時間：</span>
+                        <span id="modalTime"></span>
+                    </div>
+                </div>
+                <div class="modal-benefits">
+                    <h3>期待できる効果</h3>
+                    <ul id="modalBenefits"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
